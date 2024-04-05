@@ -1,5 +1,3 @@
-Wesh yo
-
 $$\left.
 \begin{matrix*}[l]
 \boxed{\textrm{V - ば}}\\
